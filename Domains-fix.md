@@ -1,4 +1,5 @@
-```require 'fog/openstack/models/collection'
+```
+require 'fog/openstack/models/collection'
 require 'fog/identity/openstack/v3/models/domain'
 
 module Fog
